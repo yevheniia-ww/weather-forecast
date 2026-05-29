@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background-color: #2b81ac;
+    border: 24px solid #27749b;
+}
+
+.weather-page {
+    padding: 32px 0;
+}
+
+.weather-box {
+    width: 80%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.weather-title {
+    margin: 0 0 32px;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.cities-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0;
+    border: 3px solid #ffffff;
+    background-color: #ffffff;
+}
+
+.city {
+    display: inline-block;
+    height: 140px;
+    padding: 28px 10px;
+    font-size: 24px;
+    text-align: center;
+    vertical-align: top;
+    border: 3px solid #ffffff;
+}
+
+.city-small {
+    width: 25%;
+}
+
+.city-medium {
+    width: 50%;
+}
+
+.city-large {
+    width: 100%;
+}
+
+.city-name {
+    display: block;
+    margin-bottom: 16px;
+}
+
+.city-weather {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.city-weather .wi {
+    font-size: 36px;
+    vertical-align: middle;
+}
+
+.city-lisbon {
+    background-color: #70b8db;
+}
+
+.city-paris {
+    background-color: #70d6d4;
+}
+
+.city-belgrade {
+    background-color: #b894b8;
+}
+
+.city-venice {
+    background-color: #c74747;
+}
+
+.city-tel-avive {
+    background-color: #e99685;
+}
+
+.city-cair {
+    background-color: #ffdd99;
+}
+
+.city-new-york {
+    background-color: #b9d9b9;
+}
+
+.city-new-delhi {
+    background-color: #94b8b8;
+}
+
+.city-san-francisco {
+    background-color: #d48bb3;
+}
+
+.city-tokyo {
+    background-color: #70b894;
+}
+
+.city-sydney {
+    background-color: #9999bb;
+}
+
+.cities-list:hover .city {
+    opacity: 0.5;
+}
+
+.cities-list .city:hover {
+    opacity: 1;
+}
+
+.weather-note {
+    margin: 32px 0 0;
+    font-size: 16px;
+}
